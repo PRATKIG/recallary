@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "recallary"
+version = "0.1.0"
+description = "Long-term memory for AI agents in one SQLite file: full-text search ranked by relevance, recency and importance, facts that replace old ones, per-user scopes and real deletion. Zero-dependency Python."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["agent-memory", "ai-agents", "long-term-memory", "llm", "sqlite", "fts5", "context-engineering", "rag", "python"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/recallary"
+
+[project.scripts]
+recallary = "recallary.cli:main"
+
+[tool.ruff]
+line-length = 125
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
